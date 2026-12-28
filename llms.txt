@@ -1,0 +1,14 @@
+# Rahul Mathur — public writing pilot
+
+Nine public articles, text and tables, no authentication or JavaScript needed. Illustrations remain on Notion. Each article links to the original.
+
+## Articles
+- [Why creator led brands fail?](https://rjmathur.github.io/writing/articles/why-creator-led-brands-fail-69ede4.html): Published 2026-12-18; [Markdown](https://rjmathur.github.io/writing/articles/why-creator-led-brands-fail-69ede4.md)
+- [What would Myntra look like if it were built today? HolyDrip is the answer](https://rjmathur.github.io/writing/articles/what-would-myntra-look-like-if-it-were-built-today-holydrip-is-the-answer-88eaa2.html): Published 2026-12-17; [Markdown](https://rjmathur.github.io/writing/articles/what-would-myntra-look-like-if-it-were-built-today-holydrip-is-the-answer-88eaa2.md)
+- [Bhupinder’s conviction to start InCred](https://rjmathur.github.io/writing/articles/bhupinder-s-conviction-to-start-incred-296c9d.html): Published 2026-12-16; [Markdown](https://rjmathur.github.io/writing/articles/bhupinder-s-conviction-to-start-incred-296c9d.md)
+- [Should a Consumer Brand go on Shark Tank?](https://rjmathur.github.io/writing/articles/should-a-consumer-brand-go-on-shark-tank-71fb8d.html): Published 2026-12-16; [Markdown](https://rjmathur.github.io/writing/articles/should-a-consumer-brand-go-on-shark-tank-71fb8d.md)
+- [How Asia Works is a must read](https://rjmathur.github.io/writing/articles/how-asia-works-is-a-must-read-b32779.html): Published 2026-12-15; [Markdown](https://rjmathur.github.io/writing/articles/how-asia-works-is-a-must-read-b32779.md)
+- [How Vidit from Meesho does Customer Research](https://rjmathur.github.io/writing/articles/how-vidit-from-meesho-does-customer-research-5a62c0.html): Published 2026-07-02; [Markdown](https://rjmathur.github.io/writing/articles/how-vidit-from-meesho-does-customer-research-5a62c0.md)
+- [is Tailoring a terrible business?](https://rjmathur.github.io/writing/articles/is-tailoring-a-terrible-business-e1304b.html): Published 2026-05-14; [Markdown](https://rjmathur.github.io/writing/articles/is-tailoring-a-terrible-business-e1304b.md)
+- [How Meesho uses AI?](https://rjmathur.github.io/writing/articles/how-meesho-uses-ai-327463.html): Published 2026-05-11; [Markdown](https://rjmathur.github.io/writing/articles/how-meesho-uses-ai-327463.md)
+- [Meesho’s Angel investors got a 210x return!](https://rjmathur.github.io/writing/articles/meesho-s-angel-investors-got-a-210x-return-6c5353.html): Published 2025-12-04; [Markdown](https://rjmathur.github.io/writing/articles/meesho-s-angel-investors-got-a-210x-return-6c5353.md)
